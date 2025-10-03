@@ -1,0 +1,1 @@
+﻿{ manifest_version: 2.0, id: zbx_widget_ejemplo, type: widget, name: Widget Ejemplo, namespace: ZbxWidgetEjemplo, version: 1.0.0, author: Autor}
